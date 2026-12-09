@@ -22,7 +22,7 @@
 | --- | --- |
 | **[`junkyojp-stack/junkyo-action`](https://github.com/junkyojp-stack/junkyo-action)** | Zero-dependency **GitHub Action & CLI (`@v1`)** for JIS X 8341-3:2016 & WCAG 2.2 AA CI/CD gates |
 | **[`junkyojp-stack/jis-x-8341-3-checklist`](https://github.com/junkyojp-stack/jis-x-8341-3-checklist)** | Authoritative **JIS X 8341-3 (38 criteria)** & **WCAG 2.2 AA (55 criteria)** Excel-ready CSV, JSON & Annex JB HTML templates |
-| **[`junkyojp-stack/zenn-content`](https://github.com/junkyojp-stack/zenn-content)** | Technical guides on Playwright + `axe-core` accessibility automation and practical WordPress WCAG fixes |
+| **[`junkyojp-stack/zenn-content`](https://github.com/junkyojp-stack/zenn-content)** | Technical guides published at **[`zenn.dev/junkyojp`](https://zenn.dev/junkyojp)** on Playwright + `axe-core`, WordPress WCAG fixes, and VPAT 2.5 |
 
 ---
 
