@@ -26,7 +26,10 @@
 
 ---
 
-### Contact & B2B Inquiries
+### Official Channels & Inquiries
 
+* Product Website: [https://junkyo.jp/](https://junkyo.jp/)
 * Web Form / Invoice Consultation: [https://junkyo.jp/contact.html](https://junkyo.jp/contact.html)
+* Engineering Blog (Zenn): [https://zenn.dev/junkyojp](https://zenn.dev/junkyojp)
+* Build Log & Guides (note): [https://note.com/junkyojp](https://note.com/junkyojp)
 * Email: `junkyo.jp@gmail.com` / `support@junkyo.jp`
